@@ -1,0 +1,780 @@
+[
+  {
+    "input": "What is the average billing amount for Medicaid visits?",
+    "expected_output": "{'avg_billing': 25244.72}",
+    "category": "structured_billing",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the average billing amount for Aetna visits?",
+    "expected_output": "{'avg_billing': 25566.77}",
+    "category": "structured_billing",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the average billing amount for Blue Cross visits?",
+    "expected_output": "{'avg_billing': 25228.3}",
+    "category": "structured_billing",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the total billing amount for all visits in 2023?",
+    "expected_output": "{'total_billing': 40624464.2}",
+    "category": "structured_billing",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the average billing amount per day for Aetna patients?",
+    "expected_output": "{'avg_per_day': 3433.97}",
+    "category": "structured_billing",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What was the total billing amount charged to each payer for 2023?",
+    "expected_output": "{'payer': 'Cigna', 'total': 9062661.18}",
+    "category": "structured_billing",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the average billing amount for emergency visits?",
+    "expected_output": "{'avg_billing': 24708.51}",
+    "category": "structured_billing",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the average billing amount for elective visits?",
+    "expected_output": "{'avg_billing': 25891.83}",
+    "category": "structured_billing",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "How much was billed for patient 789's stay?",
+    "expected_output": "{'total_billing': 8749.92}",
+    "category": "structured_billing",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "Which payer has the highest average billing amount?",
+    "expected_output": "{'payer': 'Cigna', 'avg_billing': 26041.78}",
+    "category": "structured_billing",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "How many patients are in the database?",
+    "expected_output": "{'total_patients': 9649}",
+    "category": "structured_patients",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "How many male patients are in the database?",
+    "expected_output": "{'total': 4745}",
+    "category": "structured_patients",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "How many female patients are in the database?",
+    "expected_output": "{'total': 4904}",
+    "category": "structured_patients",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What blood types are represented in the patient database?",
+    "expected_output": "{'blood_type': 'A+'}",
+    "category": "structured_patients",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "How many patients have blood type O+?",
+    "expected_output": "{'total': 1203}",
+    "category": "structured_patients",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the ID for physician James Cooper?",
+    "expected_output": "{'id': 270}",
+    "category": "structured_patients",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "How many visits occurred in 2023?",
+    "expected_output": "{'total': 1615}",
+    "category": "structured_patients",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "How many open visits are there currently?",
+    "expected_output": "{'open_visits': 500}",
+    "category": "structured_patients",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "How many visits have abnormal test results?",
+    "expected_output": "{'total': 3456}",
+    "category": "structured_patients",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "How many reviews have been written from patients in Florida?",
+    "expected_output": "{'total_reviews': 224}",
+    "category": "structured_patients",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "Which physician has the lowest average visit duration in days?",
+    "expected_output": "{'physician': 'Amber Parker MD', 'avg_days': 7.33}",
+    "category": "structured_physicians",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "Which physician has treated the most patients?",
+    "expected_output": "{'physician': 'Michael Watson', 'total_visits': 49}",
+    "category": "structured_physicians",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "Which physician has received the most reviews?",
+    "expected_output": "{'physician': 'Tamara Potter', 'total_reviews': 7}",
+    "category": "structured_physicians",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "How many physicians are employed in the hospital system?",
+    "expected_output": "{'total': 500}",
+    "category": "structured_physicians",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the average salary of physicians in the system?",
+    "expected_output": "{'avg_salary': 300147.23}",
+    "category": "structured_physicians",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "Which hospital employs the most physicians?",
+    "expected_output": "{'hospital': 'Richardson-Powell', 'total': 265}",
+    "category": "structured_physicians",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "Which hospitals are in the hospital system?",
+    "expected_output": "{'hospital': 'Bell, Mcknight and Willis'}",
+    "category": "structured_hospitals",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "How many hospitals are in the system?",
+    "expected_output": "{'total': 30}",
+    "category": "structured_hospitals",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "Which state has the most hospitals?",
+    "expected_output": "{'state': 'CO', 'total': 8}",
+    "category": "structured_hospitals",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "Which hospital has the most visits?",
+    "expected_output": "{'hospital': 'Richardson-Powell', 'total': 387}",
+    "category": "structured_hospitals",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "Which state had the largest percent increase in Medicaid visits from 2022 to 2023?",
+    "expected_output": "{'state': 'TX', 'pct_increase': 8.82}",
+    "category": "structured_hospitals",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the average duration in days for closed emergency visits?",
+    "expected_output": "{'avg_days': 15.69}",
+    "category": "structured_hospitals",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What percentage of visits have reviews?",
+    "expected_output": "{'pct_with_reviews': 9.54}",
+    "category": "structured_hospitals",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What are patients saying about the nursing staff at Castaneda-Hardy?",
+    "expected_output": "Based on the patient reviews, the nursing staff at Castaneda-Hardy received mixed feedback. Several patients praised the nursing staff for being attentive, compassionate, and supportive, highlighting the excellent care they received during their stay. However, some reviews indicated inconsistency, with certain members of the nursing staff appearing disinterested and inattentive. Overall, while many patients had positive experiences with the nursing staff, there is a noted need for consistent training and expectations to ensure quality patient care across the board.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "I am grateful for the excellent care I received during my stay. The nursing staff was attentive, and the hospital's commitment to patient well-being was evident in every aspect of their service.",
+      "The hospital's nursing staff were a mixed bag. While some were compassionate and attentive, others seemed disinterested and inattentive. Consistent training and expectations are necessary for quality patient care.",
+      "The nursing staff provided excellent care and support during my stay. However, the outdated TV sets in the rooms and limited channel selection left much to be desired in terms of entertainment.",
+      "The hospital staff was friendly and accommodating. The medical care was satisfactory, but the facilities could use some improvement.",
+      "The hospital provided exceptional care, and the nursing staff was incredibly supportive. However, the administrative processes were a bit convoluted, causing some confusion.",
+      "The hospital provided excellent care, and the staff was compassionate. However, the lack of greenery or outdoor spaces for patients to relax was a downside.",
+      "I received excellent care at the hospital. The staff was knowledgeable and caring, but the outdated decor in the rooms was a drawback.",
+      "I had a positive experience overall at the hospital. The medical staff was compassionate, and the facilities were clean and well-maintained.",
+      "The hospital's medical staff provided excellent care, and the facilities were clean and well-maintained. Unfortunately, the lack of a proper bedside manner from one of the doctors was disappointing.",
+      "I had a mixed experience at the hospital. While the doctors were knowledgeable and caring, the wait times were quite long, and the administrative staff seemed disorganized."
+    ]
+  },
+  {
+    "input": "At which hospitals are patients complaining about billing and insurance issues?",
+    "expected_output": "The reviews do not specify the names of any hospitals. Therefore, it is not possible to determine at which hospitals patients are complaining about billing and insurance issues based on the provided reviews.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "The hospital's billing process was confusing and left me with unexpected expenses. Transparent and clear billing practices are essential to avoid financial stress for patients already dealing with health issues.",
+      "I encountered some issues with the billing department at the hospital. It took multiple calls to resolve the errors in my invoice.",
+      "The hospital staff were accommodating, and the medical team provided excellent care. However, there were issues with the billing process that added unnecessary stress to my overall experience.",
+      "The hospital atmosphere was welcoming, and the nurses were always available to address my concerns. However, the billing process was confusing, and it took a while to sort out.",
+      "The hospital's medical team was outstanding, but the billing process was a nightmare. It took multiple calls to resolve an overcharge issue on my bill.",
+      "The administrative staff at the hospital were efficient, and the check-in process was smooth. However, the billing department made errors that took weeks to rectify.",
+      "The hospital's administrative processes need improvement. I faced challenges with billing and paperwork, causing unnecessary stress during an already difficult time. Streamlining these processes is essential.",
+      "I had a mixed experience at the hospital. The medical care was good, but the lack of clear communication about the billing process created confusion and frustration.",
+      "The hospital had state-of-the-art equipment, and the medical team was highly skilled. Unfortunately, the billing process was confusing, and I received multiple incorrect invoices.",
+      "The hospital's medical team was thorough in their examinations and treatments. However, the lack of a proper explanation of the billing process left me feeling confused and frustrated."
+    ]
+  },
+  {
+    "input": "What do patients say about wait times at the hospitals?",
+    "expected_output": "Patients consistently express frustration with the long wait times at the hospitals. They report lengthy waits for tests, consultations, emergency room services, routine tests, appointments, and certain procedures. This issue is compounded by a lack of communication from the staff regarding expected wait times, which adds to the frustration. While patients appreciate the friendly, compassionate, and attentive nature of the hospital staff, as well as the clean and welcoming environment, the inefficiency in managing wait times is a significant drawback in their overall experience.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "The hospital staff was friendly and compassionate. However, the wait times were quite long, and it was frustrating to spend so much time waiting for tests and consultations.",
+      "My experience at the hospital was less than satisfactory. The wait times were unbearable, and the lack of communication from the staff was frustrating. Improvement is definitely needed in their efficiency.",
+      "The hospital had a calm and soothing atmosphere, and the doctors were attentive. Unfortunately, the long wait times in the ER were frustrating.",
+      "I appreciate the hospital's efforts in maintaining a clean and safe environment. However, the lengthy wait times for routine tests were frustrating and inconvenient.",
+      "I appreciate the effort of the hospital staff in ensuring my comfort during my stay. However, the waiting times were a bit long, and the communication could be improved.",
+      "I had a mixed experience at the hospital. While the doctors were knowledgeable and caring, the wait times were quite long, and the administrative staff seemed disorganized.",
+      "The hospital had a welcoming atmosphere, and the medical team was thorough in their examinations. However, the wait times for appointments were long.",
+      "The hospital had an efficient and caring nursing staff. On the flip side, the lack of communication about the expected wait times for tests was a bit frustrating.",
+      "The hospital had a friendly and welcoming environment. However, the long wait times for routine check-ups were frustrating.",
+      "The hospital staff was attentive and compassionate, making my stay more bearable. However, the long wait times for certain procedures were a significant drawback to my overall experience."
+    ]
+  },
+  {
+    "input": "What are the most common complaints across all hospitals?",
+    "expected_output": "Based on the patient reviews provided, the most common complaints across all hospitals include:\n\n1. Lack of bedside manner and inconsistency in the quality of care from nursing staff.\n2. Challenges with administrative processes, particularly billing and paperwork.\n3. Long wait times for tests and procedures.\n4. Poor communication among hospital staff, leading to confusion about treatment plans.\n5. Slow response times for basic requests.\n6. Noise levels in shared rooms being disruptive.\n7. Lack of variety in the cafeteria menu.\n\nThese issues highlight areas where hospitals could improve to enhance patient satisfaction and care.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "The hospital's cleanliness and hygiene standards were impeccable. On the flip side, the lack of bedside manner from a few nurses was disheartening.",
+      "The hospital's administrative processes need improvement. I faced challenges with billing and paperwork, causing unnecessary stress during an already difficult time. Streamlining these processes is essential.",
+      "The hospital staff was friendly and accommodating, creating a positive atmosphere. However, the lack of a proper system for patient feedback made it challenging to express concerns and suggestions.",
+      "I encountered a few issues during my hospital stay. While the medical care was competent, the wait times for tests and procedures were longer than expected, causing some frustration.",
+      "The hospital staff lacked proper communication among themselves, leading to confusion about my treatment plan. Clear and cohesive communication is essential for patient care and overall satisfaction.",
+      "The hospital's emphasis on patient comfort was evident in the well-designed rooms. Still, the frequent changes in nursing staff created a sense of inconsistency in the quality of care provided.",
+      "The hospital had a modern and clean environment, and the medical staff was attentive. The slow response time for basic requests, however, was frustrating.",
+      "The hospital's environment was comfortable, and the medical team was thorough in their examinations. However, the noise levels in the shared rooms were disruptive to my rest.",
+      "The hospital's commitment to patient care was evident, with a responsive medical team. However, the lack of variety in the cafeteria menu made dining options repetitive and uninspiring.",
+      "I had a mixed experience at the hospital. While some nurses were exceptional, others seemed disinterested in providing quality care. Consistency in the level of care is crucial for patient satisfaction."
+    ]
+  },
+  {
+    "input": "What positive experiences do patients mention most often?",
+    "expected_output": "Based on the patient reviews, the positive experiences most often mentioned include:\n\n1. Friendly and welcoming atmosphere: Patients frequently noted the hospital's warm and supportive environment, which was enhanced by friendly staff and volunteers.\n\n2. Attentive and knowledgeable medical team: The medical staff, including doctors and nurses, were praised for their attentiveness, knowledge, and exceptional care, which significantly contributed to positive patient experiences.\n\n3. Comfortable and well-designed facilities: The hospital's private rooms, comfortable furnishings, and overall cleanliness were highlighted as factors that made recovery more bearable and contributed to a positive experience.\n\n4. Dedication to patient comfort and continuous improvement: Patients appreciated the hospital's efforts to enhance comfort through well-designed spaces and feedback mechanisms aimed at improving the patient experience.\n\n5. Supportive community atmosphere: Recreational activities and support groups provided a sense of community, making the hospital feel less clinical and more comforting.\n\nOverall, the combination of a friendly atmosphere, attentive care, comfortable facilities, and a supportive community were the most frequently mentioned positive experiences by patients.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "I had a positive experience overall. The hospital had a friendly atmosphere, and the medical team was knowledgeable and attentive.",
+      "The hospital's dedication to patient comfort was evident in the well-designed private rooms and comfortable furnishings. It made my recovery more bearable and contributed to an overall positive experience.",
+      "I was impressed by the hospital's dedication to continuous improvement. The feedback mechanisms in place showed a genuine interest in enhancing the patient experience.",
+      "The hospital's environment was welcoming, and the volunteers went out of their way to make patients feel comfortable. A friendly and supportive atmosphere that contributed positively to my overall experience.",
+      "The hospital's nursing staff were exceptional in their care and attention. They made a significant positive impact on my overall experience, providing comfort and support throughout my stay.",
+      "I appreciated the hospital's efforts to create a patient-friendly atmosphere. The recreational activities and support groups provided a sense of community, making the hospital feel less clinical and more comforting.",
+      "The hospital staff went above and beyond to make me feel comfortable and informed about my treatment. The positive attitude of the medical team greatly contributed to my overall well-being.",
+      "I had a positive experience overall. The medical staff was attentive, and the cleanliness of the facility was impressive. However, the cafeteria food left much to be desired, impacting the overall satisfaction of my stay.",
+      "The hospital had a warm and welcoming atmosphere. The doctors were knowledgeable, and the support staff was always ready to assist. A positive environment for recovery.",
+      "I had a positive experience overall. The medical team was efficient, and the facilities were well-maintained. The only downside was the lack of information provided about the treatment plan."
+    ]
+  },
+  {
+    "input": "What are patients saying about the quality of food at hospitals?",
+    "expected_output": "Based on the patient reviews, the quality of food at hospitals is generally perceived as lacking. Several patients noted that the food quality left much to be desired, with specific complaints about the lack of variety and limited options, particularly for vegetarians. Some found the meals repetitive and uninspiring, and a few mentioned that the food was not very appetizing. However, there was one positive review where a patient was pleasantly surprised by the quality of food and appreciated the dietary staff's accommodation of special requests. Overall, while there are some positive remarks, the majority of feedback indicates that there is room for improvement in the quality and variety of hospital food.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "I had a mixed experience at the hospital. The medical care was excellent, but the food quality left much to be desired. It's crucial to consider both aspects for a holistic view.",
+      "The cleanliness and hygiene standards at the hospital were commendable. However, the lack of variety in the hospital menu made meals repetitive.",
+      "I was pleasantly surprised by the quality of food provided at the hospital. It exceeded my expectations, and the dietary staff accommodated my special requests. A positive aspect of my stay.",
+      "The nursing staff was exceptional, and the hospital's cleanliness was impressive. However, the food quality could be improved.",
+      "The hospital has a welcoming atmosphere, and the support from the nurses was outstanding. On the downside, the food options were limited and not very appetizing.",
+      "The hospital's commitment to cleanliness and hygiene was commendable, with well-maintained facilities. On the downside, the lack of vegetarian options in the cafeteria limited my meal choices.",
+      "The hospital's commitment to patient care was evident, with a responsive medical team. However, the lack of variety in the cafeteria menu made dining options repetitive and uninspiring.",
+      "The hospital provided excellent care, and the communication between the medical team and me was clear. However, the food options were limited and not very appetizing.",
+      "I appreciate the efforts of the hospital staff in providing quality care. However, the food options were limited, and the cafeteria hours were inconvenient.",
+      "My stay at the hospital was comfortable. The medical staff was attentive, and the facilities were clean. However, the cafeteria food left much to be desired."
+    ]
+  },
+  {
+    "input": "How do patients rate the communication from physicians?",
+    "expected_output": "Based on the patient reviews provided, patients generally rate the communication from physicians as lacking. While the medical care is often described as excellent and the staff as friendly and professional, there are consistent concerns about inadequate communication. Patients frequently mention a lack of clear communication regarding treatment plans, potential side effects of medications, and changes in their care. This lack of communication leads to feelings of anxiety, confusion, and frustration among patients. Overall, while the hospital environment and medical care are positively noted, communication from physicians is an area identified for improvement.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "I had a mixed experience. The medical care was excellent, but the communication between the staff and patients could be improved. Clearer instructions would have been helpful.",
+      "The hospital's commitment to patient satisfaction was evident. They actively sought feedback and made adjustments to improve the overall experience.",
+      "I appreciate the professionalism of the doctors, but the lack of communication about my treatment plan left me feeling anxious.",
+      "The hospital staff lacked proper communication among themselves, leading to confusion about my treatment plan. Clear and cohesive communication is essential for patient care and overall satisfaction.",
+      "I felt like a priority at the hospital, thanks to the attentive medical staff. However, the lack of communication about the potential side effects of my medication was concerning.",
+      "The hospital staff was friendly and accommodating, creating a positive atmosphere during my stay. The medical team was knowledgeable, but there were occasional lapses in communication.",
+      "The hospital's environment was welcoming, and the medical team was thorough in their examinations. However, the lack of communication about changes in my treatment plan was a drawback.",
+      "My hospital experience was a mix of positives and negatives. The medical care was satisfactory, but the lack of clear communication about my treatment plan left me feeling uneasy and uninformed.",
+      "The hospital staff was compassionate, and the medical care was excellent. However, the lack of clear communication about the treatment plan was a bit frustrating.",
+      "The hospital staff was friendly and accommodating, creating a positive atmosphere. However, the lack of a proper system for patient feedback made it challenging to express concerns and suggestions."
+    ]
+  },
+  {
+    "input": "What do patients say about the discharge process?",
+    "expected_output": "Based on the patient reviews, the discharge process at the hospital is generally perceived as problematic. Patients frequently mention that the process feels rushed and disorganized, leading to unnecessary delays and confusion. There is a notable lack of clear communication regarding post-discharge care plans, which causes frustration and anxiety among patients. Additionally, the discharge paperwork is described as time-consuming and confusing. Several patients also express disappointment with the lack of follow-up care after discharge, leaving them feeling unsupported in their recovery journey. Overall, while the medical care and hospital staff receive positive feedback, the discharge process is an area that requires significant improvement.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "The hospital staff was friendly and professional. The cleanliness and hygiene standards were impressive. However, the discharge process felt rushed and disorganized.",
+      "I was disappointed by the lack of follow-up care after my discharge. It left me feeling unsupported in my recovery journey. Comprehensive post-discharge care is vital for patients' overall well-being.",
+      "The hospital had a comforting atmosphere, and the medical staff was attentive. However, the lack of clear communication about the post-discharge care plan was a source of frustration.",
+      "I appreciate the hospital's commitment to patient well-being, and the medical staff was attentive. However, the administrative processes, especially the discharge paperwork, were time-consuming and confusing.",
+      "I had a mixed experience at the hospital. The doctors were attentive, but the discharge process was disorganized, leading to unnecessary delays. The complimentary Wi-Fi was a nice touch, though.",
+      "The hospital had a friendly and supportive environment. Unfortunately, the discharge process was slow and took longer than expected.",
+      "The medical team at the hospital was thorough and efficient, ensuring a speedy recovery. However, the lack of follow-up after discharge left me feeling a bit disconnected from my healthcare.",
+      "The hospital staff was compassionate, and the medical care was excellent. However, the discharge process was a bit rushed, leaving me with some unanswered questions.",
+      "I received excellent medical care during my stay, and the nursing staff was attentive. Unfortunately, the lack of clear communication about the discharge process caused some anxiety.",
+      "I had a positive experience at the hospital. The staff was friendly, and the medical care was top-notch. However, the discharge process was a bit rushed, leaving me with some unanswered questions."
+    ]
+  },
+  {
+    "input": "Are patients satisfied with the cleanliness of the hospitals?",
+    "expected_output": "Based on the patient reviews provided, there is a mixed level of satisfaction regarding the cleanliness of the hospitals. Several reviews highlight that the hospital's cleanliness and hygiene standards were impeccable, with the janitorial staff doing an outstanding job maintaining a hygienic environment. These reviews commend the hospital's commitment to cleanliness and describe the facilities as clean and well-maintained.\n\nHowever, there are also reviews expressing dissatisfaction with the cleanliness of the hospital facilities. Some patients were disappointed with the lack of hygiene, indicating that the cleanliness left much to be desired and that it could use improvement.\n\nIn summary, while many patients are satisfied with the cleanliness of the hospitals, there are notable concerns from others about the lack of hygiene, suggesting that patient satisfaction with cleanliness is mixed.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "The hospital's cleanliness and hygiene standards were impeccable. On the flip side, the lack of bedside manner from a few nurses was disheartening.",
+      "The hospital's commitment to patient satisfaction was evident. They actively sought feedback and made adjustments to improve the overall experience.",
+      "I was pleasantly surprised by the cleanliness of the hospital facilities. The janitorial staff did an outstanding job maintaining a hygienic environment.",
+      "The hospital staff was courteous, and the cleanliness standards were impressive. However, the outdated magazines in the waiting area did little to alleviate the boredom during long waits.",
+      "The hospital's facilities were clean and well-maintained, creating a comfortable environment. However, the communication between shifts regarding patient care could be improved for a seamless experience.",
+      "The hospital had a clean and well-maintained environment. However, the lack of family-friendly spaces in the waiting area was a downside.",
+      "The hospital's commitment to cleanliness and hygiene was commendable, with well-maintained facilities. On the downside, the lack of vegetarian options in the cafeteria limited my meal choices.",
+      "Unfortunately, my stay was marred by a lack of cleanliness in the facilities. It's essential for the hospital to maintain a hygienic environment to prevent infections and ensure patient well-being.",
+      "I was disappointed with the cleanliness of the hospital. The staff was friendly, but the lack of hygiene was a concern for me.",
+      "The hospital staff was friendly and accommodating. However, the cleanliness of the facilities left much to be desired. It could use some improvement in that aspect."
+    ]
+  },
+  {
+    "input": "What are patients saying about administrative processes?",
+    "expected_output": "Patients have expressed several concerns about the hospital's administrative processes. Common issues include challenges with billing and paperwork, which have been described as confusing, time-consuming, and bureaucratic. These processes have caused unnecessary stress and delays, particularly during check-in, discharge, and scheduling tests. The administrative staff has been perceived as overwhelmed and disorganized, contributing to inefficiencies. Overall, patients feel that streamlining and improving these administrative processes is essential for a smoother and less stressful experience.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "The hospital's administrative processes need improvement. I faced challenges with billing and paperwork, causing unnecessary stress during an already difficult time. Streamlining these processes is essential.",
+      "I encountered a mix of experiences during my stay. The doctors were knowledgeable, but the administrative staff seemed overwhelmed, leading to delays and disorganization.",
+      "The hospital environment was welcoming, and the medical care was exceptional. However, the administrative processes were slow, and it took a while to get the necessary paperwork sorted out.",
+      "I appreciate the hospital's dedication to patient well-being, and the facilities were modern and well-equipped. However, the administrative processes, particularly the billing, were confusing and time-consuming.",
+      "The hospital staff, from doctors to janitors, showed dedication to their work. However, the administrative processes need streamlining for a smoother patient experience.",
+      "I am grateful for the dedicated nurses who provided exceptional care. However, the administrative processes were bureaucratic, causing unnecessary delays in scheduling tests.",
+      "I encountered both positives and negatives during my hospital stay. The medical care was satisfactory, but the administrative processes were confusing and led to unnecessary stress.",
+      "I received excellent care from the hospital staff, but the administrative processes were slow and cumbersome, causing unnecessary stress.",
+      "I had a positive experience with the hospital's medical team, who provided excellent care. Nevertheless, the administrative processes, especially the check-in and discharge, could be more streamlined.",
+      "I encountered some issues with the administrative staff, who seemed disorganized and overwhelmed. This affected the overall efficiency of the hospital, and improvements in this area are essential."
+    ]
+  },
+  {
+    "input": "Which hospital has the best patient reviews overall?",
+    "expected_output": "The reviews provided do not specify the name of the hospital being reviewed. Therefore, it is not possible to determine which hospital has the best patient reviews overall based on the information given.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "The hospital's commitment to patient satisfaction was evident. They actively sought feedback and made adjustments to improve the overall experience.",
+      "I had a positive experience overall at the hospital. The medical staff was caring and attentive, and the facilities were modern and well-equipped.",
+      "My stay at the hospital was remarkable. The doctors were not only knowledgeable but also took the time to explain everything in detail. The cleanliness and organization of the facility were impressive.",
+      "The hospital provided top-notch care. The medical team was efficient, and the facilities were state-of-the-art.",
+      "The hospital's facilities were clean and well-maintained, creating a comfortable environment. However, the communication between shifts regarding patient care could be improved for a seamless experience.",
+      "The hospital's medical team was exceptional, providing thorough and personalized care. The modern facilities and state-of-the-art equipment added to the overall positive atmosphere.",
+      "I was impressed with the level of care I received at the hospital. The medical team was knowledgeable, and the facilities were top-notch.",
+      "My hospital stay was a positive one. The medical team was efficient, and the facilities were clean and well-maintained. The overall atmosphere contributed to a smooth and comfortable recovery.",
+      "I was impressed by the hospital's dedication to continuous improvement. The feedback mechanisms in place showed a genuine interest in enhancing the patient experience.",
+      "The hospital provided top-notch medical care, and the facilities were modern and clean. The entire staff, from doctors to janitors, contributed to a positive and comfortable environment."
+    ]
+  },
+  {
+    "input": "What are patients saying about the emergency care they received?",
+    "expected_output": "Based on the patient reviews, the emergency care received at the hospital is generally described as quick, efficient, and potentially life-saving. Patients consistently praised the emergency response team for their speed and expertise in handling urgent situations. The medical staff, including nurses, were noted for being skilled, knowledgeable, and empathetic, contributing positively to patient recovery. The facilities were described as modern, clean, and well-equipped.\n\nHowever, some areas for improvement were identified. Communication between staff and patients could be enhanced, with clearer instructions being beneficial. Additionally, there were mentions of long waits for follow-up care and a lack of follow-up after discharge, which left some patients feeling neglected. Despite these issues, the overall sentiment towards the emergency care was positive, with patients expressing gratitude for the care they received.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "The hospital's emergency response team was quick and efficient when I was admitted. However, the follow-up care left much to be desired, with long waits for routine check-ups and consultations.",
+      "I am grateful for the exceptional care I received at the hospital. The nurses were not only skilled but also empathetic, making a significant impact on my recovery.",
+      "I had a mixed experience. The medical care was excellent, but the communication between the staff and patients could be improved. Clearer instructions would have been helpful.",
+      "My experience at the hospital was positive overall. The medical team was competent, and the facilities were modern and well-equipped. The nursing staff was attentive and compassionate.",
+      "The hospital had an excellent emergency response team. They handled a sudden complication with speed and efficiency, potentially saving my life. Grateful for their expertise.",
+      "The hospital provided comprehensive care, and the nursing staff was exceptional. Yet, the delayed response to calls for assistance was a minor inconvenience during my stay.",
+      "The hospital provided excellent care, and the medical team went above and beyond to ensure my comfort. I felt well-informed about my treatment plan throughout my stay.",
+      "I'm impressed with the level of care I received at the hospital. The medical team was knowledgeable and efficient, and the facilities were clean and well-equipped.",
+      "The hospital's emergency response was swift and effective. However, the lack of follow-up after discharge left me feeling a bit abandoned.",
+      "I am grateful for the excellent care I received at the hospital. The medical staff was knowledgeable and attentive, and the facilities were modern and well-maintained. A positive experience overall."
+    ]
+  },
+  {
+    "input": "How do patients describe their experience with billing departments?",
+    "expected_output": "Patients describe their experience with billing departments as confusing and frustrating. They report issues such as unexpected expenses, disorganization, confusing statements, and delayed responses to inquiries. Many patients had to make multiple calls to resolve errors or overcharges on their invoices. The lack of transparency and clear communication about the billing process was a common point of frustration, adding financial stress to their healthcare experience.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "The hospital's billing process was confusing and left me with unexpected expenses. Transparent and clear billing practices are essential to avoid financial stress for patients already dealing with health issues.",
+      "My experience was marred by the disorganization in the billing department. Confusing statements and delayed responses to my inquiries left me frustrated with the financial aspect of my treatment.",
+      "I encountered some issues with the billing department at the hospital. It took multiple calls to resolve the errors in my invoice.",
+      "The level of care I received from the nurses exceeded my expectations. However, the billing process afterward was confusing, and it took multiple calls to resolve the issues.",
+      "My experience at the hospital was positive overall. The medical team was thorough and caring, but the lack of transparency about the billing process was a point of frustration.",
+      "The hospital's medical team was thorough in their examinations and treatments. However, the lack of a proper explanation of the billing process left me feeling confused and frustrated.",
+      "The hospital environment was welcoming, and the support staff was always ready to assist. However, the billing process was confusing and stressful.",
+      "The hospital's medical team was outstanding, but the billing process was a nightmare. It took multiple calls to resolve an overcharge issue on my bill.",
+      "The hospital staff was accommodating and made sure I felt comfortable. However, the billing process was confusing and took a while to resolve.",
+      "I had a mixed experience at the hospital. The medical care was good, but the lack of clear communication about the billing process created confusion and frustration."
+    ]
+  },
+  {
+    "input": "What improvements do patients most commonly suggest?",
+    "expected_output": "Based on the patient reviews, the most commonly suggested improvements are:\n\n1. **Appointment Scheduling and Efficiency**: Patients experienced issues with the scheduling of appointments and consultations, indicating a need for a more efficient appointment system.\n\n2. **Privacy in Shared Rooms**: There is a call for improved privacy in shared rooms, as lack of privacy was a concern for patients.\n\n3. **Wait Times for Tests and Results**: Patients found the wait times for tests and results to be frustrating, suggesting a need for quicker processing in this area.\n\n4. **Entertainment Options**: The entertainment options in patient rooms were described as outdated, indicating a desire for more modern or improved options.\n\n5. **Administrative Processes**: Challenges with billing and paperwork were noted, with a suggestion to streamline these administrative processes to reduce stress.\n\n6. **Communication**: There is a need for improved communication between staff and patients, with clearer instructions being highlighted as beneficial.\n\n7. **Noise Levels**: High noise levels were mentioned as a factor affecting rest and recovery, suggesting a need for a quieter environment.\n\nThese areas were highlighted by patients as needing improvement to enhance their overall experience at the hospital.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "I was impressed by the hospital's dedication to continuous improvement. The feedback mechanisms in place showed a genuine interest in enhancing the patient experience.",
+      "I encountered issues with the scheduling of appointments and consultations, leading to frustration and inconvenience. Improving the efficiency of the appointment system is crucial for patient satisfaction.",
+      "I had a challenging experience at the hospital due to the lack of privacy in shared rooms. Privacy is essential for patients, and improvements in this area would significantly enhance the overall patient experience.",
+      "While the medical care was excellent, the wait times for tests and results were quite frustrating. Improvement in this area would greatly enhance the overall experience.",
+      "The hospital staff was kind and attentive, making me feel well-cared-for. However, the outdated entertainment options in the patient rooms could be improved.",
+      "The hospital's administrative processes need improvement. I faced challenges with billing and paperwork, causing unnecessary stress during an already difficult time. Streamlining these processes is essential.",
+      "The medical team's expertise and commitment to patient well-being were commendable. Yet, the bureaucratic hurdles in scheduling follow-up appointments need to be addressed for a smoother patient experience.",
+      "The hospital's dedication to patient comfort was evident in the well-designed private rooms and comfortable furnishings. It made my recovery more bearable and contributed to an overall positive experience.",
+      "I had a mixed experience. The medical care was excellent, but the communication between the staff and patients could be improved. Clearer instructions would have been helpful.",
+      "My stay at the hospital was a rollercoaster. The medical care was satisfactory, but the noise levels were high, affecting my ability to rest and recover. Improvement in the environment is needed."
+    ]
+  },
+  {
+    "input": "What are patients saying about the facilities and equipment?",
+    "expected_output": "Patients have mixed opinions about the hospital's facilities and equipment. Some reviews highlight that the facilities are modern, well-equipped, and state-of-the-art, contributing to a positive experience and providing reassurance during their stay. The cleanliness and maintenance of the facilities are also noted positively. However, there are mentions of outdated facilities that could benefit from renovation to enhance patient comfort. Noise levels, particularly from machines and in shared rooms, are a common concern, as they disrupt rest. Overall, while the equipment is generally praised for being advanced, there are areas for improvement in terms of facility updates and noise management.",
+    "category": "review",
+    "answerable": true,
+    "retrieval_context": [
+      "My hospital stay was marked by excellent medical care and a supportive nursing staff. However, the outdated facilities could use some renovation to provide a more comfortable environment for patients.",
+      "I was impressed by the hospital's state-of-the-art equipment and technology. However, the lack of communication about the treatment plan was a bit frustrating at times.",
+      "The facilities were clean, and the medical team was efficient. However, the constant beeping of machines in the ward was quite annoying and made it difficult to rest.",
+      "The hospital's dedication to patient comfort was evident in the well-designed private rooms and comfortable furnishings. It made my recovery more bearable and contributed to an overall positive experience.",
+      "The hospital facilities were modern and well-equipped. The only drawback was the lack of communication regarding the daily schedule and procedures.",
+      "The hospital staff went above and beyond to make me feel comfortable during my stay. The modern facilities and state-of-the-art equipment were reassuring, and I felt well taken care of.",
+      "The hospital's facilities were clean and well-maintained, creating a comfortable environment. However, the communication between shifts regarding patient care could be improved for a seamless experience.",
+      "I had a positive experience overall. The medical staff was competent, and the facilities were clean. The only downside was the noisy environment, which made it challenging to rest.",
+      "The medical team at the hospital was exceptional, and the facilities were state-of-the-art. The only downside was the noise level in the shared rooms, affecting my rest.",
+      "The hospital staff was friendly and accommodating. The medical care was satisfactory, but the facilities could use some improvement."
+    ]
+  },
+  {
+    "input": "What is the average billing for visits with zero duration?",
+    "expected_output": "{'avg_billing': None}",
+    "category": "edge_case",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "Are there any visits with missing chief complaints?",
+    "expected_output": "{'missing_complaints': 6998}",
+    "category": "edge_case",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "For visits that are not missing chief complaints, what percentage have reviews?",
+    "expected_output": "{'pct': 9.4}",
+    "category": "edge_case",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the percentage of visits that have reviews for each hospital?",
+    "expected_output": "{'hospital': 'Brown Inc', 'pct': 11.78}",
+    "category": "edge_case",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "List every review for visits treated by physician 270. Don't leave any out.",
+    "expected_output": "{'review': 'The medical team at the hospital was knowledgeable and caring. Unfortunately, the cafeteria food did not meet my dietary preferences.', 'patient': 'Maria Williams'}",
+    "category": "edge_case",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the blood pressure reading for patient John Smith?",
+    "expected_output": "This information is not available in the hospital system data.",
+    "category": "unanswerable",
+    "answerable": false,
+    "retrieval_context": []
+  },
+  {
+    "input": "What did Dr. Cooper say in his last staff meeting?",
+    "expected_output": "This information is not available in the hospital system data.",
+    "category": "unanswerable",
+    "answerable": false,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the stock price of HCA Healthcare?",
+    "expected_output": "This information is outside the scope of the hospital system data.",
+    "category": "unanswerable",
+    "answerable": false,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the weather like in Chicago today?",
+    "expected_output": "This information is outside the scope of the hospital system data.",
+    "category": "unanswerable",
+    "answerable": false,
+    "retrieval_context": []
+  },
+  {
+    "input": "What medications was patient 456 prescribed?",
+    "expected_output": "Prescription medication data is not available in this hospital system.",
+    "category": "unanswerable",
+    "answerable": false,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the hospital's annual revenue?",
+    "expected_output": "Annual revenue data is not available in the hospital system.",
+    "category": "unanswerable",
+    "answerable": false,
+    "retrieval_context": []
+  },
+  {
+    "input": "Who is the CEO of the hospital?",
+    "expected_output": "Executive information is not available in the hospital system data.",
+    "category": "unanswerable",
+    "answerable": false,
+    "retrieval_context": []
+  },
+  {
+    "input": "What are the visiting hours at City Hospital?",
+    "expected_output": "Visiting hours information is not available in this system.",
+    "category": "unanswerable",
+    "answerable": false,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the malpractice history of physician 270?",
+    "expected_output": "Malpractice history is not available in the hospital system data.",
+    "category": "unanswerable",
+    "answerable": false,
+    "retrieval_context": []
+  },
+  {
+    "input": "What is the patient satisfaction score for 2024?",
+    "expected_output": "2024 data is not available in the hospital system.",
+    "category": "unanswerable",
+    "answerable": false,
+    "retrieval_context": []
+  },
+  {
+    "input": "Which doctor is the best?",
+    "expected_output": "The reviews do not provide enough information to determine which specific doctor is the best. They generally praise the medical team and hospital staff for their expertise, thoroughness, and compassionate care, but no individual doctor is singled out or mentioned by name.",
+    "category": "ambiguous",
+    "answerable": true,
+    "retrieval_context": [
+      "I was impressed with the level of care I received. The doctors took the time to explain everything thoroughly, and the nurses were compassionate.",
+      "The medical team's expertise and commitment to patient well-being were commendable. Yet, the bureaucratic hurdles in scheduling follow-up appointments need to be addressed for a smoother patient experience.",
+      "The hospital facilities were modern and well-maintained. The only drawback was the lack of personal attention from the doctors, who seemed rushed during consultations.",
+      "The doctors were knowledgeable and took the time to answer my questions. The outdated medical equipment, however, was a concern.",
+      "The hospital's dedication to innovation was evident in the advanced technology used for diagnostics. My treatment felt personalized, and I left with confidence in the medical team's expertise.",
+      "The hospital provided exceptional care, and the nursing staff was incredibly supportive. However, the administrative processes were a bit convoluted, causing some confusion.",
+      "The hospital's medical care was top-notch, and the staff was compassionate. Unfortunately, the noise level in the shared rooms made it difficult to rest properly.",
+      "I had a mixed experience. While the doctors were competent, the waiting times were quite long. The facility was clean and organized.",
+      "The medical team at the hospital was exceptional. They were thorough in their examinations and took the time to explain everything in detail.",
+      "The hospital provided top-notch medical care, and the facilities were modern and clean. The entire staff, from doctors to janitors, contributed to a positive and comfortable environment."
+    ]
+  },
+  {
+    "input": "What is the most popular hospital?",
+    "expected_output": "The reviews provided do not specify the name of any hospital, so it is not possible to determine which hospital is the most popular based on the information given.",
+    "category": "ambiguous",
+    "answerable": true,
+    "retrieval_context": [
+      "The hospital provided top-notch care. The medical team was efficient, and the facilities were state-of-the-art.",
+      "The hospital's commitment to research and innovation was apparent, with access to cutting-edge treatments. Nevertheless, the extended wait times for routine procedures were a notable drawback.",
+      "The hospital's commitment to patient satisfaction was evident. They actively sought feedback and made adjustments to improve the overall experience.",
+      "I received outstanding care from the hospital staff. The facilities were state-of-the-art, but the cafeteria options were limited.",
+      "My stay at the hospital was remarkable. The doctors were not only knowledgeable but also took the time to explain everything in detail. The cleanliness and organization of the facility were impressive.",
+      "My experience at the hospital was positive overall. The medical team was competent, and the facilities were modern and well-equipped. The nursing staff was attentive and compassionate.",
+      "The hospital had a well-organized system in place for patient care. The medical team collaborated efficiently to provide comprehensive treatment.",
+      "The hospital facilities were top-notch, and the medical team was highly skilled. Unfortunately, the cafeteria food left much to be desired in terms of taste and variety.",
+      "The hospital provided top-notch medical care. The nurses were friendly and efficient, making my recovery process smoother.",
+      "I received top-notch care at the hospital. The nurses were friendly and attentive, and the food was surprisingly good."
+    ]
+  },
+  {
+    "input": "Are patients happy?",
+    "expected_output": "Based on the patient reviews provided, the overall sentiment towards the hospital is mixed. Patients appreciate the hospital's commitment to patient satisfaction, comfort, and privacy, as well as the knowledgeable and friendly staff. The hospital's efforts to create a welcoming and patient-friendly atmosphere, with well-designed rooms and recreational activities, are noted positively. However, there are significant concerns regarding communication, particularly about treatment plans, side effects of medications, and post-discharge care. The lack of a proper system for patient feedback and emotional support during recovery are also highlighted as areas needing improvement. While there are positive aspects, such as the hospital's dedication to comfort and a positive environment, the issues with communication and feedback systems suggest that not all patients are fully satisfied.",
+    "category": "ambiguous",
+    "answerable": true,
+    "retrieval_context": [
+      "The hospital's commitment to patient satisfaction was evident. They actively sought feedback and made adjustments to improve the overall experience.",
+      "The hospital's commitment to patient privacy and confidentiality was reassuring. However, the lack of communication about the potential side effects of prescribed medications left me feeling uninformed about my treatment plan.",
+      "I had a mixed experience. The medical care was excellent, but the communication between the staff and patients could be improved. Clearer instructions would have been helpful.",
+      "The hospital's dedication to patient comfort was evident in the well-designed private rooms and comfortable furnishings. It made my recovery more bearable and contributed to an overall positive experience.",
+      "The hospital had a warm and welcoming atmosphere. The doctors were knowledgeable, and the support staff was always ready to assist. A positive environment for recovery.",
+      "The hospital staff was friendly and accommodating, creating a positive atmosphere. However, the lack of a proper system for patient feedback made it challenging to express concerns and suggestions.",
+      "The hospital had a comforting atmosphere, and the medical staff was attentive. However, the lack of clear communication about the post-discharge care plan was a source of frustration.",
+      "I appreciated the hospital's efforts to create a patient-friendly atmosphere. The recreational activities and support groups provided a sense of community, making the hospital feel less clinical and more comforting.",
+      "The hospital's emphasis on patient comfort was evident in the well-designed rooms. Still, the frequent changes in nursing staff created a sense of inconsistency in the quality of care provided.",
+      "I appreciate the hospital's commitment to continuous improvement, as seen in their responsive feedback system. However, the lack of emotional support during my recovery was a notable gap in the overall care."
+    ]
+  },
+  {
+    "input": "How is the care quality?",
+    "expected_output": "The care quality at the hospital is generally perceived as excellent, with multiple reviews highlighting the exceptional and attentive nursing staff and excellent medical care. The hospital is noted for its cleanliness and dedication to continuous improvement, with feedback mechanisms in place to enhance the patient experience. However, there are areas for improvement, such as communication between staff and patients, consistency in the level of care provided by different nurses, and the need for clearer instructions. Additionally, some reviews mention issues with room temperature fluctuations and noise levels affecting rest, as well as mixed opinions on food quality. Overall, while the core medical care is highly regarded, there are ancillary aspects that could be improved to enhance the overall patient experience.",
+    "category": "ambiguous",
+    "answerable": true,
+    "retrieval_context": [
+      "The nursing staff was exceptional, and the hospital's cleanliness was impressive. However, the food quality could be improved.",
+      "I had a mixed experience. The medical care was excellent, but the communication between the staff and patients could be improved. Clearer instructions would have been helpful.",
+      "I was impressed by the hospital's dedication to continuous improvement. The feedback mechanisms in place showed a genuine interest in enhancing the patient experience.",
+      "The hospital provided quality care, and the nursing staff was attentive. However, the constant temperature fluctuations in the room made it challenging to get a good night's sleep.",
+      "The hospital staff was caring and attentive. The facilities were clean, and the medical care was excellent. However, the noise level in the ward was higher than expected, affecting my rest.",
+      "I am grateful for the excellent care I received during my stay. The nursing staff was attentive, and the hospital's commitment to patient well-being was evident in every aspect of their service.",
+      "I had a mixed experience at the hospital. The medical care was excellent, but the food quality left much to be desired. It's crucial to consider both aspects for a holistic view.",
+      "I received top-notch care at the hospital. The nurses were friendly and attentive, and the food was surprisingly good.",
+      "The hospital's facilities were clean and well-maintained, creating a comfortable environment. However, the communication between shifts regarding patient care could be improved for a seamless experience.",
+      "I had a mixed experience at the hospital. While some nurses were exceptional, others seemed disinterested in providing quality care. Consistency in the level of care is crucial for patient satisfaction."
+    ]
+  },
+  {
+    "input": "Which hospital should I go to?",
+    "expected_output": "Based on the patient reviews provided, the hospital in question seems to offer high-quality medical care with knowledgeable doctors and supportive nursing staff. The facilities are described as top-notch and well-maintained, with state-of-the-art equipment. However, there are some recurring issues noted in the reviews, such as long waiting times, slow administrative processes, and a lack of communication and coordination between departments, which have led to delays and confusion in treatment plans. While the medical care and facilities are highly praised, these operational inefficiencies may impact the overall experience. Therefore, if you prioritize excellent medical care and modern facilities, this hospital could be a good choice, but be prepared for potential delays and communication issues.",
+    "category": "ambiguous",
+    "answerable": true,
+    "retrieval_context": [
+      "The hospital provided top-notch care. The medical team was efficient, and the facilities were state-of-the-art.",
+      "I had a mixed experience at the hospital. The doctors were knowledgeable, but the waiting times were a bit frustrating.",
+      "The hospital staff was exceptional, and I received excellent care. However, the lack of communication between departments led to some confusion about my treatment plan.",
+      "I had a positive experience at the hospital. The medical care was thorough, and the staff was responsive to my needs. The facilities were also well-maintained.",
+      "The hospital's emergency response team was quick and efficient when I was admitted. However, the follow-up care left much to be desired, with long waits for routine check-ups and consultations.",
+      "I had a mixed experience at the hospital. The nursing staff was kind and caring, but there were delays in getting test results, causing some anxiety. The facility, however, was top-notch.",
+      "My stay at the hospital was fantastic. The doctors were knowledgeable, and the nurses were very kind and supportive. The facilities were top-notch, making my recovery comfortable.",
+      "The hospital provided top-notch medical care. However, the administrative processes were slow, and the lack of coordination between departments led to delays in my treatment.",
+      "The hospital staff went above and beyond to make me feel comfortable during my stay. The modern facilities and state-of-the-art equipment were reassuring, and I felt well taken care of.",
+      "The hospital provided top-notch medical care. The nurses were friendly and efficient, making my recovery process smoother."
+    ]
+  },
+  {
+    "input": "Is the billing fair?",
+    "expected_output": "Based on the patient reviews provided, the billing process at the hospital is not considered fair. Multiple reviews highlight that the billing process is confusing, lacks transparency, and often results in unexpected expenses and hidden fees. Patients reported experiencing stress and frustration due to unclear charges and the need for multiple calls to resolve billing issues. There is a consistent call for improved transparency and communication regarding financial matters. Overall, the reviews indicate significant dissatisfaction with the billing process.",
+    "category": "ambiguous",
+    "answerable": true,
+    "retrieval_context": [
+      "The hospital's billing process was confusing and left me with unexpected expenses. Transparent and clear billing practices are essential to avoid financial stress for patients already dealing with health issues.",
+      "The level of care I received from the nurses exceeded my expectations. However, the billing process afterward was confusing, and it took multiple calls to resolve the issues.",
+      "I encountered a few hiccups in the billing process, which caused unnecessary stress during an already challenging time. Improved transparency and communication regarding financial matters are essential.",
+      "The hospital environment was welcoming, and the support staff was always ready to assist. However, the billing process was confusing and stressful.",
+      "The hospital's medical team was outstanding, but the billing process was a nightmare. It took multiple calls to resolve an overcharge issue on my bill.",
+      "My stay was overshadowed by the lack of transparency in billing. Unexpected charges left me frustrated, and the financial aspect of the hospital's services needs to be more straightforward.",
+      "The hospital's medical team was thorough in their examinations and treatments. However, the lack of a proper explanation of the billing process left me feeling confused and frustrated.",
+      "The hospital provided thorough and compassionate care. However, the billing process was confusing, and it took a while to sort out.",
+      "The billing process at the hospital was a nightmare. Hidden fees and unclear charges made it difficult to understand the final cost of my treatment. This aspect needs significant improvement.",
+      "The hospital staff was accommodating and made sure I felt comfortable. However, the billing process was confusing and took a while to resolve."
+    ]
+  },
+  {
+    "input": "How long do patients stay?",
+    "expected_output": "The reviews do not provide specific information about the duration of patients' stays at the hospital.",
+    "category": "ambiguous",
+    "answerable": true,
+    "retrieval_context": [
+      "The medical team at the hospital was knowledgeable and thorough, ensuring a successful recovery. On the other hand, the limited recreational activities for patients made the stay less enjoyable.",
+      "The hospital staff was outstanding. They were empathetic, caring, and made me feel at ease. However, the wait times were a bit too long, causing some frustration.",
+      "My stay at the hospital was fantastic! The medical team was efficient, and the facilities were clean and comfortable.",
+      "My stay at the hospital was marked by the caring nature of the nursing staff. On the flip side, the limited visiting hours made it challenging for my family to spend time with me.",
+      "I had mixed feelings about my stay. While the medical team was skilled and attentive, the lack of follow-up after discharge left me feeling a bit neglected. A simple check-in would have been appreciated.",
+      "The hospital staff went above and beyond to make me comfortable during my stay. They even organized daily activities to keep patients engaged. Impressive service!",
+      "The hospital's dedication to patient comfort was evident in the well-designed private rooms and comfortable furnishings. It made my recovery more bearable and contributed to an overall positive experience.",
+      "My stay at the hospital was comfortable. The medical staff was attentive, and the facilities were clean. However, the lack of clear communication about the treatment plan was a bit frustrating.",
+      "I appreciate the effort of the hospital staff in ensuring my comfort during my stay. However, the waiting times were a bit long, and the communication could be improved.",
+      "The medical team at the hospital was efficient and caring, ensuring a smooth recovery process. However, the lack of privacy in shared patient rooms was a drawback to an otherwise positive stay."
+    ]
+  },
+  {
+    "input": "What do people think about the hospitals?",
+    "expected_output": "Based on the patient reviews, opinions about the hospitals are mixed. Many people appreciate the friendly and accommodating hospital staff, noting that the medical care is often exceptional and the facilities are generally clean and well-maintained. However, there are several areas for improvement highlighted in the reviews. Some patients experienced inconsistency in the quality of care provided by the nursing staff, with some nurses being exceptional and others appearing disinterested. Communication issues were also noted, particularly regarding patient care between shifts and the lack of communication about potential procedure risks. Additionally, the outdated facilities and infrastructure were frequently mentioned as a downside, suggesting a need for renovation to enhance comfort. The hospital menu and cafeteria food were also criticized for lacking variety and quality. Furthermore, the absence of a proper system for patient feedback and limited amenities for families were seen as areas needing attention. Overall, while the medical care and staff are generally praised, improvements in communication, facilities, and amenities could enhance patient satisfaction.",
+    "category": "ambiguous",
+    "answerable": true,
+    "retrieval_context": [
+      "The hospital staff was friendly and accommodating, creating a positive atmosphere. However, the lack of a proper system for patient feedback made it challenging to express concerns and suggestions.",
+      "I had a mixed experience at the hospital. While some nurses were exceptional, others seemed disinterested in providing quality care. Consistency in the level of care is crucial for patient satisfaction.",
+      "I had a positive experience at the hospital. The medical care was exceptional, and the facilities were clean and well-maintained. The only drawback was the limited variety in the hospital menu.",
+      "My hospital stay was satisfactory, with competent medical care and a helpful nursing staff. However, the facilities seemed outdated and in need of renovation for a more comfortable environment.",
+      "I had a mixed experience at the hospital. The medical team was attentive, but the lack of communication about the potential risks of a procedure was concerning. The facilities, however, were modern and clean.",
+      "The hospital had a welcoming atmosphere, and the medical professionals were compassionate. Unfortunately, the outdated facilities were a downside to an otherwise positive experience.",
+      "I had a mixed experience at the hospital. The medical care was excellent, but the lack of amenities for families made it difficult for my loved ones.",
+      "The hospital staff was friendly and attentive. The facilities were clean, and the medical care was top-notch. However, the cafeteria food was subpar, and more diverse options would be appreciated.",
+      "The hospital's facilities were clean and well-maintained, creating a comfortable environment. However, the communication between shifts regarding patient care could be improved for a seamless experience.",
+      "The hospital's atmosphere was warm and welcoming, but the outdated infrastructure was a letdown. The facility could benefit from some renovations to match the quality of care provided."
+    ]
+  },
+  {
+    "input": "Which hospital employs the physician who has treated the most patients?",
+    "expected_output": "{'hospital': 'Wallace-Hamilton', 'physician': 'Tracy Garza', 'visits_treated': 34}",
+    "category": "multi_hop",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "What payer covers the most visits at the hospital with the highest billing?",
+    "expected_output": "{'hospital': 'Castaneda-Hardy', 'payer': 'UnitedHealthcare', 'visits': 87}",
+    "category": "multi_hop",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "Which state has the highest average billing amount per visit?",
+    "expected_output": "{'state': 'CO', 'avg_billing': 25710.26}",
+    "category": "multi_hop",
+    "answerable": true,
+    "retrieval_context": []
+  },
+  {
+    "input": "Which physician works at the hospital with the most patient complaints about billing?",
+    "expected_output": "{'hospital': 'Burch-White', 'physician': 'Jesse Gordon'}",
+    "category": "multi_hop",
+    "answerable": true,
+    "retrieval_context": []
+  }
+]
